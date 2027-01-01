@@ -2,6 +2,8 @@
 
 A pin-pull puzzle game set in a snowy house at night. Gold coins, hot coals, and water sit in chambers above a cold family — pull the pins in the right order to warm the stove, fill the bath, and get the gold to Mum without flooding anyone or melting the treasure.
 
+**Play it live:** https://mohammed-anka.github.io/pin-pull-rescue-game/
+
 ## How to play
 
 - **Tap a gold pin** to pull it out and release what's behind it.
